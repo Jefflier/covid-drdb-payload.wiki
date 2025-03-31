@@ -6,7 +6,7 @@ This document is about how to contribute to the database, how to enter data, and
 
 1. Create a new issue page, with the `author name + DOI` of the paper, and read the paper. Any questions or comments should be discussed in this issue page.
 2. Extract key data points, and organize them in several Excel spreadsheets with corresponding table headers.
-3. [Fork](https://github.com/hivdb/covid-drdb-payload/fork) the [`covid-drdb-payload`](https://github.com/hivdb/covid-drdb-payload) repository, convert Excel spreadsheets to CSV files with corresponding name schemas, save all CSV files into corresponding folders.
+3. [Fork](https://github.com/Jefflier/covid-drdb-payload/fork) the [`covid-drdb-payload`](https://github.com/Jefflier/covid-drdb-payload) repository, convert Excel spreadsheets to CSV files with corresponding name schemas, save all CSV files into corresponding folders.
 4. Create a pull request for checking data consistency automatically and for reviewing.
 
 Because of the complexity of entering data, we can divide them into two main steps. **Biomedical steps** are about extracting data from papers. **Database steps** are about formatting the data to database-friendly format, and using software to check the data before finally merging them into the main repository.
@@ -15,7 +15,7 @@ Because of the complexity of entering data, we can divide them into two main ste
 
 Because of the heterogeneity of data, we provide different documents to explain them separately.
 
-- [Enter neutralization data (mAb)](/hivdb/covid-drdb-payload/wiki/Enter-neutralization-data-(mAb))
+- [Enter-neutralization-data-(mAb).md](https://github.com/user-attachments/files/19529545/Enter-neutralization-data-.mAb.md)
   - [template file](/hivdb/covid-drdb-payload/files/8931853/mAb_template.xlsx)
 - [Enter neutralization data (plasma)](/hivdb/covid-drdb-payload/wiki/Enter-neutralization-data-(plasma))
   - [template file](/hivdb/covid-drdb-payload/files/8932789/plasma_template.xlsx)
