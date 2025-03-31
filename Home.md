@@ -1,5 +1,3 @@
-[_Footer.md](https://github.com/user-attachments/files/19529506/_Footer.md)
-[_Sidebar.md](https://github.com/user-attachments/files/19529507/_Sidebar.md)
 [Entering-selection-data.md](https://github.com/user-attachments/files/19529508/Entering-selection-data.md)
 [Enter-neutralization-data-(mAb).md](https://github.com/user-attachments/files/19529509/Enter-neutralization-data-.mAb.md)
 [Enter-neutralization-data-(metadata-tables).md](https://github.com/user-attachments/files/19529510/Enter-neutralization-data-.metadata-tables.md)
