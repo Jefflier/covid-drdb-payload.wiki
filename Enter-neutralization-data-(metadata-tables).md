@@ -100,9 +100,9 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | dilution_fold                              |             |        |         |         |
 | dilutions                                  | number of dilutions performed            |        |         |         |
 | Vol. of serum dilution per well (μL)       |             |        |         |         |
-| virus_amount                               |             | TCID50 or CCID50, or PFU       |         |         |
-| cell_no.                                   |             |        |         |         |
-| culture_time                               |             | hour       |         | just enter number, transfer to hours        |
+| virus_amount                               | amount of virus added for neutralization per well            | TCID50 or CCID50, or PFU       |         |         |
+| cell_no.                                   | number of cells added per well            |        |         |         |
+| culture_time                               | culture/incubation time after addtion of virus and cells            | hour       |         | just enter number, transfer to hours        |
 | read_out                                   | method of assay result read out            |        | CPE, plaque, or focus        |         |
 | measurement1                               |             |        |         |         |
 | measurement2                               |             |        | NT50, NT80, NT90        |         |
