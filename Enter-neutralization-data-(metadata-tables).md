@@ -27,11 +27,12 @@ About create a new RefID, please read [here](/hivdb/covid-drdb-payload/wiki/Name
 
 The [`isolates.d`](/hivdb/covid-drdb-payload/tree/master/tables/isolates.d) is for organizing isolates by studies. All files in this folder will be merged in to [`isolates.csv`](/hivdb/covid-drdb-payload/blob/master/tables/isolates.csv) file.
 
-The concept of `isolates` in the database is for recording variants and mutations. Each neutralization data should link to an **isolate**. Each **isolate name** represents a list of **mutations** and an **isolate** may belongs to a **variant**. Please see [Record Variants, isolates, and mutations](/hivdb/covid-drdb-payload/wiki/Record-Variants,-isolates,-and-mutations) for more details.
+The concept of `isolates` in the database is for recording isolates, variants and mutations. Each neutralization data should link to an **isolate**. Each **isolate name** represents a list of **mutations** and an **isolate** may belongs to a **variant**. Please see [Record Variants, isolates, and mutations](/hivdb/covid-drdb-payload/wiki/Record-Variants,-isolates,-and-mutations) for more details.
 
-Please find the `isolate` and `mutations` from the paper in the orders below:
+Information of isolates/variants and mutations usually appear in the 'Methods' section of the paper, sometimes in the Appendix.  Please find the `isolate`, 'variants' and `mutations` from the paper in the orders below:
 
-1. **GISAID/GenBank**. Please find the sequence by GISAID ID or GISAID name, then download the FASTA file, and upload it into [SARS-CoV-2 Sequence Analysis program](https://covdb.stanford.edu/sierra/sars2/by-sequences/). You can download the mutation list by selecting `Spreadsheets (CSV) > Mutation list`, you can find the PANGOLIN name by clicking the button "Analyze".
+1. **GISAID/GenBank**. If the paper provided the GISAID or GenBank ID for the isolates, just enter it in the table. 
+(Note: you do not need to do this. Please find the sequence by GISAID ID or GISAID name, then download the FASTA file, and upload it into [SARS-CoV-2 Sequence Analysis program](https://covdb.stanford.edu/sierra/sars2/by-sequences/). You can download the mutation list by selecting `Spreadsheets (CSV) > Mutation list`, you can find the PANGOLIN name by clicking the button "Analyze".
 2. **Mutation list in paper**. Some papers provide the full list of mutations for the viruses. This is our alternative source of the mutation lists if the GISAID/GenBank accessions are not available from the paper. [You need to convert the genes and positions to the database format](/hivdb/covid-drdb-payload/wiki/Record-Variants,-isolates,-and-mutations).
 3. **Consensus**. If the paper only reports the name of the variants or PANGOLIN names. Please find the corresponding isolate in `isolates` table and use "[PANGOLIN NAME] full genome" for authentic virus assay or "[PANGOLIN NAME] Spike" for pseudovirus assay.
 
