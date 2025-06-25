@@ -155,7 +155,7 @@ Please read [Enter neutralization data (metadata tables)](/hivdb/covid-drdb-payl
 | rx_name             | freetext to describe plasma, you can provide infected variant name, vaccine name, dosages, etc to distinguish different plasmas   |              |         |         |
 | iso_name            | iso_name of tested virus, the name should be in `isolates` table                                                                  |              |         |         |
 | section             | Figure, table, supplementary content or paragraph number from where the data are extracted                                        |              |         |         |
-| assay_name          | Must be a value from the `assay_name` column in the [`assays.csv`](/hivdb/covid-drdb-payload/blob/master/tables/assays.csv) table |              |         |         |
+| assay_name          | Must be a value from the `assay_name` column in the 'assay' tables |              |         |         |
 | potency_type        |                                                                                                                                   |              | NT50    |         |
 | potency             | Neutralization titer                                                                                                              |              |         |         |
 | cumulative_count    | number of data points share the same value                                                                                        |              |         |         |
