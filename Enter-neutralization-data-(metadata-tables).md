@@ -20,7 +20,7 @@ About create a new RefID, please read [here](/hivdb/covid-drdb-payload/wiki/Name
 | year         |             | `YYYY`                        |         |e.g. 2022|
 | date_added   |             | `YYYY-MM-DD`                  |         |e.g. 2025/06/25|
 | date_updated |             | `YYYY-MM-DD`                  | NULL    |                                               |
-| operator     |             | `ChenJunbo`                   |         |Spell your name                                |
+| operator     |             | `Xxx Xxxxxx`                  |        |Spell your name                                 |
 
 ### [`isolates`](/hivdb/covid-drdb-payload/blob/master/tables/isolates.csv)
 
