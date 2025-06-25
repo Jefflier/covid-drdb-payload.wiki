@@ -82,4 +82,5 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | vaccine_type| one of "mRNA, Viral vector, Protein subunit, Inactivated virus, Mixed, DNA |        |         |         |
 | developer| Company or institution name                                                                                                                                                                                     |        |         |         |
 | developer_country| Country name of Company |        |         |         |
-| st_shot|           |        |         |         |                                                                                                                                                                                                 | priority |         |         |        |         |
+| st_shot|           |        |         |         |
+| priority|          |        |         |         |
