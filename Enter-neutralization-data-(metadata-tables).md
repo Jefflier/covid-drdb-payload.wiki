@@ -5,6 +5,8 @@
 - [`variants`](#variants)
 - [`isolate_mutations`](#isolate_mutations)
 - [`vaccines`](#vaccines)
+- [`assay_live_virus`](#assay_live_virus)
+- [`assay_pseudovirus`](#assay_pseudovirus)
 
 For these tables, you need to enter the data from all papers you received into each one table.
 
@@ -84,3 +86,31 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | developer_country| Country name of Company |        |         |         |
 | st_shot|           |        |         |         |
 | priority|          |        |         |         |
+
+### [`assay_live_virus`]
+### information can be found in 'Methods' or supplementary
+| Column name                                | Description | Format | Default | Comment |
+| ref_name                                   | Ref ID      |        |         |         |
+| assay_name                                 |             |        |         |         |
+| cell line                                  |             |        |         |         |
+| cell line ref.                             |             |        |         |         |
+| LOD_low                                    |             |        |         |         |
+| LOD_high                                   |             |        |         |         |
+| dilution_fold                              |             |        |         |         |
+| dilutions                                  |             |        |         |         |
+| Vol. of serum dilution per well (μL)       |             |        |         |         |
+| virus_amount                               |             |        |         |         |
+| cell_no.                                   |             |        |         |         |
+| culture_time                               |             |        |         |         |
+| read_out                                   |             |        |         |         |
+| measurement1                               |             |        |         |         |
+| measurement2                               |             |        |         |         |
+| result_calculation                         |             |        |         |         |
+| cutoff titer                               |             |        |         |         |
+| treatment of negative values               |             |        |         |         |
+| treatment of values above highest dilution |             |        |         |         |
+
+
+
+### [`assay_pseudovirus`]
+
