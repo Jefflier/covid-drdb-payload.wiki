@@ -12,11 +12,11 @@ About create a new RefID, please read [here](/hivdb/covid-drdb-payload/wiki/Name
 | Column name  | Description | Format                        | Default | Comment                                       |
 |--------------|-------------|-------------------------------|---------|-----------------------------------------------|
 | **ref_name** | RefID       |name of first author+year+(a, b if same name and year)|         |e.g. Cao22a, Yang25|
-| doi          | DOI         |                               |         |                                               |
+| doi          | DOI         |                               |         |e.g. 10.1038/s41422-021-00514-9|
 | url          |             |                               |         | Provide URL if the reference doesn't have DOI |
-| first_author |             | `Surname, Initials (no dots)` | NULL    |                                               |
-| year         |             | `YYYY`                        |         |                                               |
-| date_added   |             | `YYYY-MM-DD`                  |         |                                               |
+| first_author |             | `Surname, Initials (no dots)` | NULL    |e.g. Cao|
+| year         |             | `YYYY`                        |         |e.g. 2022|
+| date_added   |             | `YYYY-MM-DD`                  |         |e.g. 2022/10/1|
 | date_updated |             | `YYYY-MM-DD`                  | NULL    |                                               |
 
 ### [`isolates`](/hivdb/covid-drdb-payload/blob/master/tables/isolates.csv)
