@@ -69,3 +69,12 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | amino_acid   | Single letter amino acid. Mixtures with two AAs should be input as two rows. Mixtures with three or more should not be entered. `ins` for insertion, `del` for deletion, `stop` for stop codon.           |        |         |         |
 | count        |                                                                                                                                                                                                           | `NULL` |         |         |
 | total        |                                                                                                                                                                                                           | `NULL` |         |         |
+
+### [`vaccines`](/hivdb/covid-drdb-payload/blob/master/tables/vaccines.csv)
+| Column name  | Description                                                                                                                                                                                               | Format | Default | Comment |
+|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|---------|---------|
+| **vaccine_name** | Vaccine name                                                                                                                                                                                             |        |         |         |
+| vaccine_type| one of "mRNA, Viral vector, Protein subunit, Inactivated virus, Mixed, DNA |        |         |         |
+| developer| Company or institution name                                                                                                                                                                                     |        |         |         |
+| developer_country| Country name of Company |        |         |         |
+| st_shot|                                                                                                                                                                                                           | priority |         |         |
