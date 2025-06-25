@@ -4,6 +4,7 @@
 - [`isolates`](#isolates)
 - [`variants`](#variants)
 - [`isolate_mutations`](#isolate_mutations)
+- [`vaccines`](#vaccines)
 
 For these tables, you need to enter the data for all papers you received into each one table.
 
