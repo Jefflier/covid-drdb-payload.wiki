@@ -17,7 +17,6 @@ For plasma or serum, the samples were obtained from study subjects before or aft
 3. [Format data](#format-data)
   - [3.1 Metadata tables](#metadata-tables) 
     - [3.1.1 common tables](#common-tables)
-    - [3.1.2 `vaccines`](#vaccines)
   - [3.2 Neutralization potency tables](#neutralization-potency-tables)
     - [3.2.1 `rx_potency`](#rx_potency)
     - [3.2.2 `rx_fold`](#rx_fold)
@@ -146,24 +145,13 @@ In this section, we describe each table and its columns. The primary key or join
 
 Please read [Enter neutralization data (metadata tables)](/hivdb/covid-drdb-payload/wiki/Enter-neutralization-data-(metadata-tables))
 
-### [`vaccines`](/hivdb/covid-drdb-payload/blob/master/tables/vaccines.csv)
-
-| Column name       | Description                                                                | Format | Default | Comment                                  |
-|-------------------|----------------------------------------------------------------------------|--------|---------|------------------------------------------|
-| vaccine_name      | Vaccine name                                                               |        |         | Please don't save synonyms in this table |
-| vaccine_type      | one of "mRNA, Viral vector, Protein subunit, Inactivated virus, Mixed, DNA |        |         |                                          |
-| developer         | Company or institution name                                                |        |         |                                          |
-| developer_country |                                                                            |        |         |                                          |
-| st_shot           |                                                                            |        | `NULL`  |                                          |
-| priority          |                                                                            |        | `NULL`  |                                          |
-
 ### Neutralization potency tables
 
 #### [`rx_potency`](/hivdb/covid-drdb-payload/tree/master/tables/rx_potency)
 
 | Column name         | Description                                                                                                                       | Format       | Default | Comment |
 |---------------------|-----------------------------------------------------------------------------------------------------------------------------------|--------------|---------|---------|
-| ref_name            | RefID                                                                                                                             |              |         |         |
+| ref_name            | RefID                                                                                                                             |              |         |enter the 'ref_name' in the 'articles' table|
 | rx_name             | freetext to describe plasma, you can provide infected variant name, vaccine name, dosages, etc to distinguish different plasmas   |              |         |         |
 | iso_name            | iso_name of tested virus, the name should be in `isolates` table                                                                  |              |         |         |
 | section             | Figure, table, supplementary content or paragraph number from where the data are extracted                                        |              |         |         |
@@ -255,6 +243,9 @@ The concept of `subject_name` represents an individual or a group of people shar
 | subject_name    | `subject_name` from `subject_plasma` table  |        |         |         |
 | subject_species |                                             |        | Human   |         |
 | birth_year      | Calculate by `year of plasma isolate - age` |        | `NULL`  |         |
+| gender          |                                             |        | `NULL`  |         |
+| underlying disease|                                           |        | `NULL`  |         |
+| BMI             |                                             |        | `NULL`  |         |
 | num_subjects    | number of subjects                          |        | 1       |         |
 
 
