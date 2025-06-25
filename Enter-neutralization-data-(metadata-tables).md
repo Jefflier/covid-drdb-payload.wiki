@@ -36,11 +36,11 @@ Please find the `isolate` and `mutations` from the paper in the orders below:
 
 | Column name  | Description                                 | Format | Default | Comment                                                            |
 |--------------|---------------------------------------------|--------|---------|--------------------------------------------------------------------|
-| **iso_name** |                                             |        |         |                                                                    |
-| var_name     |                                             |        | `NULL`  | Please see `variants` table.                                       |
-| site_directed|                                             |        |         | `TRUE` for virus with single mutation created in lab, else `FALSE` |
-| gisaid_id    | GISAID ID **without** the prefix `EPI_ISL_` |        | `NULL`  |                                                                    |
-| genbank_accn | Genbank accession number                    |        | `NULL`  |                                                                    |
+| **iso_name** |Isolate name|        |         |                                                                    |
+| var_name     |                                             |        | `NULL`  | Please see `variants` table.                                     |
+| site_directed|Site-directed mutagenesis indicator|        |         | `TRUE` for virus with single mutation created in lab, else `FALSE` |
+| gisaid_id    | GISAID ID **without** the prefix `EPI_ISL_` |        | `NULL`  |e. g. 2158617|
+| genbank_accn | Genbank accession number                    |        | `NULL`  |LC644163|
 | sra_accn     | SRA accession number                        |        | `NULL`  |                                                                    |
 | expandable   |                                             |        |         | `TRUE` for most case; `FALSE` for non-SARS-CoV-2 viruses           |
 
@@ -49,7 +49,7 @@ Please find the `isolate` and `mutations` from the paper in the orders below:
 
 | Column name            | Description                                                                                                       | Format | Default | Comment |
 |------------------------|-------------------------------------------------------------------------------------------------------------------|--------|---------|---------|
-| var_name               | Variant name ([naming rules](/hivdb/covid-drdb-payload/wiki/Record-Variants,-isolates,-and-mutations#naming-rules)) |        |         |         |
+| var_name               | Variant name ([naming rules](/Jefflier/covid-drdb-payload/wiki/Record-Variants,-isolates,-and-mutations#naming-rules)) |        |         |         |
 | as_wildtype            | `TRUE` if this variant should be treated as a wild type; else `FALSE`                                             |        |         |         |
 | consensus_availability |                                                                                                                   |        | `FALSE` |         |
 
