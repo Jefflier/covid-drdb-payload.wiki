@@ -106,12 +106,33 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | read_out                                   | method of assay result read out            |        | CPE, plaque, or focus        |         |
 | measurement1                               |             |        |         |         |
 | measurement2                               |             |        | NT50, NT80, NT90        |         |
-| result_calculation                         |             |        |         |         |
+| result_calculation_method                  |             |        |         |         |
+| tool                                       | softwave used |        |         |         |
 | cutoff titer                               |             |        |         |         |
 | treatment of negative values               |             |        |         |         |
 | treatment of values above highest dilution |             |        |         |         |
 
-
-
 ### [`assay_pseudovirus`]
-
+| Column name                                | Description | Format | Default | Comment |
+|--------------------------------------------|-------------|--------|---------|---------|
+| ref_name                                   | Ref ID      |        |         |         |
+| assay_name                                 |             |        | pseudovirus |         |
+| backbone                                   |             |        | VSV, HIV, lentivirus |         |
+| cell line                                  | cell line name            |        |         |         |
+| cell line ref.                             | cell line reference number            |   'NULL'     |         |         |
+| LOD_low                                    | starting dilution            |        |         | do not account for further dilution after adding of virus    |
+| LOD_high                                   | highest dilution            |        |         |         |
+| dilution_fold                              |             |        |         |         |
+| dilutions                                  | number of dilutions performed            |        |         |         |
+| Vol. of serum dilution per well (μL)       |             |        |         |         |
+| virus_amount                               |             | TCID50 or CCID50, or PFU       |         |         |
+| cell_no.                                   |             |        |         |         |
+| culture_time                               |             | hour       |         | just enter number, transfer to hours        |
+| read_out                                   | method of assay result read out            |        | firefly luciferase, GFP    |         |
+| measurement1                               |             |        |         |         |
+| measurement2                               |             |        | NT50, NT80, NT90        |         |
+| result_calculation_method                  |             |        |         |         |
+| tool                                       | softwave used |        |         |         |
+| cutoff titer                               |             |        |         |         |
+| treatment of negative values               |             |        |         |         |
+| treatment of values above highest dilution |             |        |         |         |
