@@ -5,6 +5,8 @@
 - [`variants`](#variants)
 - [`isolate_mutations`](#isolate_mutations)
 
+For these tables, you need to enter the data for all papers you received into each one table.
+
 ### [`articles`](/hivdb/covid-drdb-payload/blob/master/tables/articles.csv)
 
 About create a new RefID, please read [here](/hivdb/covid-drdb-payload/wiki/Name-a-new-article,-RefID)
@@ -16,8 +18,9 @@ About create a new RefID, please read [here](/hivdb/covid-drdb-payload/wiki/Name
 | url          |             |                               |         | Provide URL if the reference doesn't have DOI |
 | first_author |             | `Surname, Initials (no dots)` | NULL    |e.g. Cao|
 | year         |             | `YYYY`                        |         |e.g. 2022|
-| date_added   |             | `YYYY-MM-DD`                  |         |e.g. 2022/10/1|
+| date_added   |             | `YYYY-MM-DD`                  |         |e.g. 2025/06/25|
 | date_updated |             | `YYYY-MM-DD`                  | NULL    |                                               |
+| operator     |             | `ChenJunbo`                   |         |Spell your name                                |
 
 ### [`isolates`](/hivdb/covid-drdb-payload/blob/master/tables/isolates.csv)
 
