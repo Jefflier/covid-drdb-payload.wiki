@@ -1,4 +1,4 @@
-For plasmas or serums, the samples were extracted after SARS-CoV-2 infection or after immunization with any kind of vaccine. The neutralization titers are the most important data. Other metadata are also required because they reflect the subject conditions of plasma neutralization. The subject history for example contains **infection variant**, **vaccine**, **dosage**, **disease severity**, **age**, **infection or immunization date**, etc.
+For plasma or serum, the samples were obtained from study subjects before or after SARS-CoV-2 infection or after immunization with any kind of vaccine. The neutralization titers are the most important data. Other metadata are also required because they reflect the subject conditions of plasma neutralization. The subject history for example contains **infection variant**, **vaccine**, **dosage**, **disease severity**, **age**, **infection or immunization date**, etc.
 
 ## Steps
 
@@ -42,6 +42,7 @@ Please pay attention to the information below in `Abstract`, `Methods and materi
 - Neutralization assay
   - Variants and mutations of SARS-CoV-2 used in the assay
   - assay type, for example `live virus`, `pseudovirus` 
+  - assay procedure and details
 - infection metadata
   - infection date
   - infection species
@@ -86,13 +87,14 @@ The "aggregation" means the convalescent plasmas (CP) or vaccinee plasmas (VP) t
 
 The "pairing" means the plasma test on different variants can be linked to the same subject. An example of unpaired data is the study provided a figure with individual points, but the points are not linked by lines, so we can't know if two points tested on different variants are the result of the same plasma sample.
 
+### Important note
 The level I (no aggregation paired data) granularity provides the most detailed data and it is the most preferred data form. If level I is not achievable, level II (no aggregation unpaired data) or level III (aggregated data paired data) is acceptable although level II is still preferred over level III. Level IV is designated for data set where only fold changes are available. Unlike level I, II, and III data, which can be deposited into the `rx_potency` table, the level IV data can be only deposited into the `rx_fold` table.
 
-Comment: Some papers may repeatedly report the same data using different representations. To reduce the duplication, we require to enter the data with finer granularity.
+Comment: Some papers may repeatedly report the same data using different representations. To reduce the duplication, we require to enter the data with finer granularity. 
 
 #### Source data files
 
-Some journals published source data files with the paper, please try to find the source data files first.
+Some journals published source data files with the paper, please try to find the source data files first. Some papers may provide raw data in supplementary tables, please download and check supplementary materials before entering neutralization data.
 
 #### Figures
 
@@ -112,7 +114,7 @@ For vectorized figures, you can use the same method as rasterized figures. You c
 
 ### Figures with paired points
 
-It is common for papers to use lines to `link/pair` data points from the same plasma sample. Please use numeric suffixes like `_1`, `_2` to distinguish different plasmas from the same figure, or add the section name like `_figure1A_`, `_Fig2B_` to distinguish plasmas from different figures.
+It is common for papers to use lines to `link/pair` data points from the same plasma sample. Please use numeric suffixes like `_1`, `_2` to distinguish different samples from the same figure, or add the section name like `_figure1A_`, `_Fig2B_` to distinguish plasmas from different figures.
 
 Some publications may overlay the paired points data with a [box-plot](https://en.wikipedia.org/wiki/Box_plot). We prefer the paired points if you can measure the value, but if it's hard to distinguish points, you can enter the average value (geomean, mean, etc) in the box plot. Please ignore the confidence interval and p-values.
 
