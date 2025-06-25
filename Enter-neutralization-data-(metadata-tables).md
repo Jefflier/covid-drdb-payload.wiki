@@ -6,7 +6,7 @@
 - [`isolate_mutations`](#isolate_mutations)
 - [`vaccines`](#vaccines)
 
-For these tables, you need to enter the data for all papers you received into each one table.
+For these tables, you need to enter the data from all papers you received into each one table.
 
 ### [`articles`](/hivdb/covid-drdb-payload/blob/master/tables/articles.csv)
 
@@ -58,7 +58,7 @@ Information of isolates/variants and mutations usually appear in the 'Methods' s
 
 ### [`isolate_mutations`](/hivdb/covid-drdb-payload/blob/master/tables/isolate_mutations.csv)
 
-# You do not need to enter this table. #
+### You do not need to enter this table. ###
 The [`isolate_mutations.d`](/hivdb/covid-drdb-payload/tree/master/tables/isolate_mutations.d) is for organizing isolate mutations by studies. All files in this folder will be merged in to [`isolate_mutations.csv`](/hivdb/covid-drdb-payload/blob/master/tables/isolate_mutations.csv) file.
 
 The `isolate_mutations` table stores a list of mutations for each `isolate` in the `isolates` table. If you are adding a new isolate to the `isolates.csv` table, then you should add the mutation list to the `isolate_mutations` table.
