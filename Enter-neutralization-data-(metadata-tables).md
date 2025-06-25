@@ -87,7 +87,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | st_shot|           |        |         |         |
 | priority|          |        |         |         |
 
-### [`assay_live_virus`]
+### [`assay_live_virus`](/Jefflier/covid-drdb-payload/blob/master/tables/vaccines.csv)
 #### information can be found in 'Methods' or supplementary
 | Column name                                | Description | Format | Default | Comment |
 |--------------------------------------------|-------------|--------|---------|---------|
@@ -112,7 +112,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | treatment of negative values               |             |        |         |         |
 | treatment of values above highest dilution |             |        |         |         |
 
-### [`assay_pseudovirus`]
+### [`assay_pseudovirus`](/Jefflier/covid-drdb-payload/blob/master/tables/vaccines.csv)
 | Column name                                | Description | Format | Default | Comment |
 |--------------------------------------------|-------------|--------|---------|---------|
 | ref_name                                   | Ref ID      |        |         |         |
