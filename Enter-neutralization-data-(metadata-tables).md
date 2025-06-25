@@ -90,6 +90,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 ### [`assay_live_virus`]
 ### information can be found in 'Methods' or supplementary
 | Column name                                | Description | Format | Default | Comment |
+|--------------------------------------------|-------------|--------|---------|---------|
 | ref_name                                   | Ref ID      |        |         |         |
 | assay_name                                 |             |        |         |         |
 | cell line                                  |             |        |         |         |
