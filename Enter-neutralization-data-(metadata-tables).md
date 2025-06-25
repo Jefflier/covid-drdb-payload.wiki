@@ -62,7 +62,7 @@ Information of isolates/variants and mutations usually appear in the 'Methods' s
 
 ### [`isolate_mutations`](/hivdb/covid-drdb-payload/blob/master/tables/isolate_mutations.csv)
 
-### You do not need to enter this table. ###
+### You do not need to enter this table.
 The [`isolate_mutations.d`](/hivdb/covid-drdb-payload/tree/master/tables/isolate_mutations.d) is for organizing isolate mutations by studies. All files in this folder will be merged in to [`isolate_mutations.csv`](/hivdb/covid-drdb-payload/blob/master/tables/isolate_mutations.csv) file.
 
 The `isolate_mutations` table stores a list of mutations for each `isolate` in the `isolates` table. If you are adding a new isolate to the `isolates.csv` table, then you should add the mutation list to the `isolate_mutations` table.
@@ -77,7 +77,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | total        |                                                                                                                                                                                                           | `NULL` |         |         |
 
 ### [`vaccines`](/hivdb/covid-drdb-payload/blob/master/tables/vaccines.csv)
-### Just need to enter the first column, 'vaccine name'. ###
+### Just need to enter the first column, 'vaccine name'.
 | Column name  | Description                                                                                                                                                                                               | Format | Default | Comment |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|---------|---------|
 | **vaccine_name** | Vaccine name                                                                                                                                                                                             |        |         |         |
@@ -88,24 +88,24 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | priority|          |        |         |         |
 
 ### [`assay_live_virus`]
-### information can be found in 'Methods' or supplementary
+#### information can be found in 'Methods' or supplementary
 | Column name                                | Description | Format | Default | Comment |
 |--------------------------------------------|-------------|--------|---------|---------|
 | ref_name                                   | Ref ID      |        |         |         |
-| assay_name                                 |             |        |         |         |
-| cell line                                  |             |        |         |         |
-| cell line ref.                             |             |        |         |         |
-| LOD_low                                    |             |        |         |         |
-| LOD_high                                   |             |        |         |         |
+| assay_name                                 |             |        | live_virus |         |
+| cell line                                  | cell line name            |        |         |         |
+| cell line ref.                             | cell line reference number            |   'NULL'     |         |         |
+| LOD_low                                    | starting dilution            |        |         | do not account for further dilution after adding of virus    |
+| LOD_high                                   | highest dilution            |        |         |         |
 | dilution_fold                              |             |        |         |         |
-| dilutions                                  |             |        |         |         |
+| dilutions                                  | number of dilutions performed            |        |         |         |
 | Vol. of serum dilution per well (μL)       |             |        |         |         |
-| virus_amount                               |             |        |         |         |
+| virus_amount                               |             | TCID50 or CCID50, or PFU       |         |         |
 | cell_no.                                   |             |        |         |         |
-| culture_time                               |             |        |         |         |
-| read_out                                   |             |        |         |         |
+| culture_time                               |             | hour       |         | just enter number, transfer to hours        |
+| read_out                                   | method of assay result read out            |        | CPE, plaque, or focus        |         |
 | measurement1                               |             |        |         |         |
-| measurement2                               |             |        |         |         |
+| measurement2                               |             |        | NT50, NT80, NT90        |         |
 | result_calculation                         |             |        |         |         |
 | cutoff titer                               |             |        |         |         |
 | treatment of negative values               |             |        |         |         |
