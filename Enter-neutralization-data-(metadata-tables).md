@@ -56,6 +56,8 @@ Information of isolates/variants and mutations usually appear in the 'Methods' s
 | consensus_availability |                                                                                                                   |        | `FALSE` |         |
 
 
+
+
 ### [`isolate_mutations`](/hivdb/covid-drdb-payload/blob/master/tables/isolate_mutations.csv)
 
 ### You do not need to enter this table. ###
@@ -73,6 +75,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | total        |                                                                                                                                                                                                           | `NULL` |         |         |
 
 ### [`vaccines`](/hivdb/covid-drdb-payload/blob/master/tables/vaccines.csv)
+### Just need to enter the first column, 'vaccine name'. ###
 | Column name  | Description                                                                                                                                                                                               | Format | Default | Comment |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|---------|---------|
 | **vaccine_name** | Vaccine name                                                                                                                                                                                             |        |         |         |
