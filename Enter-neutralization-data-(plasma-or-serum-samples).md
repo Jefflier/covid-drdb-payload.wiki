@@ -24,7 +24,7 @@ For plasma or serum, the samples were obtained from study subjects before or aft
     - [3.2.4 `subject_plasma`](#subject_plasma)
     - [3.2.5 `subject_infections`](#subject_infections)
     - [3.2.6 `subject_vaccines`](#subject_vaccines)
-    - [3.2.7 `subjects`](#subjects)
+
 4. [Submit data](#submit-data)
 
 ## Read the paper and annotate key information
@@ -235,21 +235,6 @@ The concept of `subject_name` represents an individual or a group of people shar
 | dosage               | 1st shot as 1, 2nd shot as 2, booster shot as 3, etc                                       | Integer      |         |         |
 | location             | Country name                                                                               |              |         |         |
 | section              | Figure, table, supplementary content or paragraph number from where the data are extracted |              |         |         |
-
-#### [`subjects`](/Jefflier/covid-drdb-payload/blob/master/tables/subjects)
-
-| Column name     | Description                                 | Format | Default | Comment |
-|-----------------|---------------------------------------------|--------|---------|---------|
-| ref_name        | RefID                                       |        |         |         |
-| subject_name    | `subject_name` from `subject_plasma` table  |        |         |         |
-| subject_species |                                             |        | Human   |         |
-| birth_year      | Calculate by `year of plasma isolate - age` |        | `NULL`  |         |
-| age|                                             |        | `NULL`  |         |
-| gender          |                                             |        | `NULL`  |         |
-| underlying disease|                                           |        | `NULL`  |         |
-| BMI             |                                             |        | `NULL`  |         |
-| num_subjects    | number of subjects                          |        | 1       |         |
-
 
 ## Submit data
 
