@@ -273,7 +273,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | 列名                                 | 描述                                   | 格式 | 默认值 | 备注 |
 |--------------------------------------|----------------------------------------|------|--------|------|
 | ref_name                             | 引用ID                                 |      |        |      |
-| assay_name                           | 测试名称                               |      | live_virus |     |
+| assay_name                           | 实验方法名称                               |      | live_virus |     |
 | cell line                            | 使用细胞系名称                         |      |        | 如 Vero |
 | cell line ref.                       | 细胞系参考                             |      | NULL   | 如 ATCC |
 | LOD_low                              | 起始稀释倍数                           |      | NULL   |      |
@@ -300,7 +300,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | 列名                                 | 描述                                   | 格式 | 默认值 | 备注 |
 |--------------------------------------|----------------------------------------|------|--------|------|
 | ref_name                             | 引用ID                                 |      |        |      |
-| assay_name                           | 测试名称                               |      | pseudovirus |
+| assay_name                           | 实验方法名称                               |      | pseudovirus |
 | backbone                             | 病毒载体                               | VSV, HIV等 |     |      |
 | cell line                            | 使用细胞系                             |      |        |      |
 | cell line ref.                       | 参考编号                               | NULL |        |      |
@@ -312,7 +312,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | virus_amount                         | 加入病毒量                             | TCID50, PFU 等 |     |      |
 | cell_no.                             | 加入细胞数量                           |      |        |      |
 | culture_time                         | 培养时间（小时）                       | 小时 |        |      |
-| read_out                             | 读取方法                               |      | 如 firefly luciferase |
+| read_out                             | 读取方法                               |      |  |如 firefly luciferase
 | measurement1                         | 指标1                                  |      |        |      |
 | measurement2                         | 指标2                                  |      | NT50 等 |
 | result_calculation_method            | 计算方法                               |      |        | 如 四参数非线性回归 |
