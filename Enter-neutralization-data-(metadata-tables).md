@@ -136,3 +136,163 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | cutoff titer                               |             |        |         |         |
 | treatment of negative values               |             |        |         |         |
 | treatment of values above highest dilution |             |        |         |         |
+
+### [`中文`]
+---
+title: "COVID-19 数据库表格字段说明（翻译版）"
+author: "ChatGPT 翻译整理"
+date: "`r Sys.Date()`"
+output: html_document
+---
+
+# 元数据表清单
+
+包含以下表格：
+
+- [`articles`](#articles)
+- [`isolates`](#isolates)
+- [`variants`](#variants)
+- [`isolate_mutations`](#isolate_mutations)
+- [`vaccines`](#vaccines)
+- [`assay_live_virus`](#assay_live_virus)
+- [`assay_pseudovirus`](#assay_pseudovirus)
+
+---
+
+## articles 表
+
+关于如何创建新的 RefID，请参考：[如何命名新的文章 RefID](https://github.com/Jefflier/covid-drdb-payload/wiki/Name-a-new-article,-RefID)
+
+| 列名           | 描述             | 格式                         | 默认值   | 备注 |
+|----------------|------------------|------------------------------|----------|------|
+| **ref_name**   | 引用ID           | 第一作者姓名+年份+(a/b等后缀) |          | 如 Cao22a, Yang25 |
+| doi            | DOI编号          |                              |          | 如 10.1038/s41422-021-00514-9 |
+| url            | 链接             |                              |          | 如果没有 DOI，请提供 URL |
+| first_author   | 第一作者         | 姓, 首字母（不带点）         | NULL     | 如 Cao |
+| year           | 年份             | `YYYY`                       |          | 如 2022 |
+| date_added     | 添加日期         | `YYYY-MM-DD`                 |          | 如 2025/06/25 |
+| date_updated   | 更新日期         | `YYYY-MM-DD`                 | NULL     |      |
+| operator       | 操作者姓名       | `Xxx Xxxxxx`                 |          | 请拼写出你的全名 |
+
+---
+
+## isolates 表
+
+[`isolates.d`](https://github.com/Jefflier/covid-drdb-payload/tree/master/tables/isolates.d) 用于按研究组织病毒株文件，所有文件将合并为 `isolates.csv`。
+
+> 每条中和数据都应关联一个 **isolate**。  
+> isolate 名称代表一组突变，可能属于某一变异株（variant）。
+
+查找顺序如下：
+
+1. **GISAID/GenBank**：若论文提供 ID，直接填写；
+2. **突变列表**：若无数据库 ID，可填写文中列出的突变（需格式转换）；
+3. **共识序列**：仅提供变异株名的情况，请使用如 “XBB Spike” 或 “XBB full genome”。
+
+| 列名           | 描述                     | 格式  | 默认值 | 备注 |
+|----------------|--------------------------|-------|--------|------|
+| **iso_name**   | 病毒株名称               |       |        | 如 XBB Spike, S:136Y |
+| var_name       | 变异株名                 |       | NULL   | 对应 variants 表 |
+| site_directed  | 是否定点突变             |       | FALSE  | 实验构建的填 TRUE，其他为 FALSE |
+| gisaid_id      | GISAID 编号（去掉前缀）  |       | NULL   | 如 2158617 |
+| genbank_accn   | GenBank 编号             |       | NULL   | 如 LC644163 |
+| sra_accn       | SRA 数据库编号           |       | NULL   | 如 MW822592.1 |
+| expandable     | 是否可扩展               |       | TRUE   | 非SARS-CoV-2可设为 FALSE |
+
+---
+
+## variants 表
+
+| 列名                   | 描述                                       | 格式 | 默认值 | 备注 |
+|------------------------|--------------------------------------------|------|--------|------|
+| var_name               | 变异株名称（[命名规则](https://github.com/Jefflier/covid-drdb-payload/wiki/Record-Variants,-isolates,-and-mutations#naming-rules)） |      |        |      |
+| as_wildtype            | 是否作为野生型（对照）                     |      | TRUE   | 多数为 TRUE |
+| consensus_availability | 是否有共识序列                             |      | FALSE  | 多数为 FALSE |
+
+---
+
+## isolate_mutations 表
+
+> 本表不需你手动填写，需配合 `isolates` 中新增内容由 `isolate_mutations.d` 自动生成。
+
+| 列名         | 描述                 | 格式 | 默认值 | 备注 |
+|--------------|----------------------|------|--------|------|
+| **iso_name** | 病毒株名称           |      |        |      |
+| gene         | 基因名               |      |        |      |
+| position     | 氨基酸位置           |      |        |      |
+| amino_acid   | 氨基酸（单字母）     |      |        | 插入：ins，缺失：del，终止：stop |
+| count        |                      | NULL |        |      |
+| total        |                      | NULL |        |      |
+
+---
+
+## vaccines 表
+
+> 只需填写 `vaccine_name` 一列，其他信息可补充。
+
+| 列名             | 描述                    | 格式 | 默认值 | 备注 |
+|------------------|-------------------------|------|--------|------|
+| **vaccine_name** | 疫苗名称                |      |        | 如 BNT162b2 |
+| vaccine_type     | 疫苗类型                | mRNA, 病毒载体, 蛋白亚单位, 灭活病毒, 混合, DNA |        |      |
+| developer        | 开发机构                |      |        | 如 Moderna |
+| developer_country| 所在国家                |      |        | 如 美国 |
+| st_shot          | 初始接种信息            |      |        |      |
+| priority         | 优先级信息              |      |        |      |
+
+---
+
+## assay_live_virus 表（真实病毒中和实验）
+
+信息常出现在**方法**或补充材料中：
+
+| 列名                                 | 描述                                   | 格式 | 默认值 | 备注 |
+|--------------------------------------|----------------------------------------|------|--------|------|
+| ref_name                             | 引用ID                                 |      |        |      |
+| assay_name                           | 测试名称                               |      | live_virus |     |
+| cell line                            | 使用细胞系名称                         |      |        | 如 Vero |
+| cell line ref.                       | 细胞系参考                             |      | NULL   | 如 ATCC |
+| LOD_low                              | 起始稀释倍数                           |      | NULL   |      |
+| LOD_high                             | 最高稀释倍数                           |      |        |      |
+| dilution_fold                        | 稀释倍数                               |      |        |      |
+| dilutions                            | 稀释次数                               |      |        |      |
+| Vol. of serum dilution per well (μL) | 每孔血清体积（μL）                     |      |        |      |
+| virus_amount                         | 每孔病毒量                             | TCID50, PFU等 |     |      |
+| cell_no.                             | 每孔细胞数                             |      |        |      |
+| culture_time                         | 培养时间（小时）                       | 小时 |        | 只填数字 |
+| read_out                             | 结果读取方式                           |      | CPE, plaque等 |
+| measurement1                         | 指标1                                  |      |        | 如 50%中和滴度 |
+| measurement2                         | 指标2                                  |      | NT50 等 |
+| result_calculation_method            | 计算方法                               |      |        | 如 Spearman-Karber |
+| tool                                 | 使用软件                               |      |        | 如 R package |
+| cutoff titer                         | 阈值                                   |      |        |      |
+| treatment of negative values         | 阴性处理方式                           |      |        |      |
+| treatment of values above highest dilution | 超值处理方式                      |      |        |      |
+
+---
+
+## assay_pseudovirus 表（假病毒中和实验）
+
+| 列名                                 | 描述                                   | 格式 | 默认值 | 备注 |
+|--------------------------------------|----------------------------------------|------|--------|------|
+| ref_name                             | 引用ID                                 |      |        |      |
+| assay_name                           | 测试名称                               |      | pseudovirus |
+| backbone                             | 病毒载体                               | VSV, HIV等 |     |      |
+| cell line                            | 使用细胞系                             |      |        |      |
+| cell line ref.                       | 参考编号                               | NULL |        |      |
+| LOD_low                              | 起始稀释倍数                           |      |        |      |
+| LOD_high                             | 最高稀释倍数                           |      |        |      |
+| dilution_fold                        | 每次稀释倍数                           |      |        |      |
+| dilutions                            | 稀释次数                               |      |        |      |
+| Vol. of serum dilution per well (μL) | 每孔血清体积                           |      |        |      |
+| virus_amount                         | 加入病毒量                             | TCID50, PFU 等 |     |      |
+| cell_no.                             | 加入细胞数量                           |      |        |      |
+| culture_time                         | 培养时间（小时）                       | 小时 |        |      |
+| read_out                             | 读取方法                               |      | 如 firefly luciferase |
+| measurement1                         | 指标1                                  |      |        |      |
+| measurement2                         | 指标2                                  |      | NT50 等 |
+| result_calculation_method            | 计算方法                               |      |        | 如 四参数非线性回归 |
+| tool                                 | 软件名称                               |      |        | 如 GraphPad Prism |
+| cutoff titer                         | 判定阈值                               |      |        |      |
+| treatment of negative values         | 阴性值处理                             |      |        |      |
+| treatment of values above highest dilution | 超值处理方式                      |      |        |      |
+
