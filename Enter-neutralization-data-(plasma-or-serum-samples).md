@@ -244,6 +244,7 @@ The concept of `subject_name` represents an individual or a group of people shar
 | subject_name    | `subject_name` from `subject_plasma` table  |        |         |         |
 | subject_species |                                             |        | Human   |         |
 | birth_year      | Calculate by `year of plasma isolate - age` |        | `NULL`  |         |
+| age|                                             |        | `NULL`  |         |
 | gender          |                                             |        | `NULL`  |         |
 | underlying disease|                                           |        | `NULL`  |         |
 | BMI             |                                             |        | `NULL`  |         |
