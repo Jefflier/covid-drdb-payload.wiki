@@ -138,13 +138,6 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | treatment of values above highest dilution |             |        |         |         |
 
 ### [`中文`]
----
-title: "COVID-19 数据库表格字段说明（翻译版）"
-author: "ChatGPT 翻译整理"
-date: "`r Sys.Date()`"
-output: html_document
----
-
 # 元数据表清单
 
 包含以下表格：
