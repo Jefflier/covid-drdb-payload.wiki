@@ -107,7 +107,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | measurement1                               |             |        |         |         |
 | measurement2                               |             |        | NT50, NT80, NT90        |         |
 | result_calculation_method                  |             |        |         |         |
-| tool                                       | softwave used |        |         |         |
+| tool                                       | software used |        |         |         |
 | cutoff titer                               |             |        |         |         |
 | treatment of negative values               |             |        |         |         |
 | treatment of values above highest dilution |             |        |         |         |
@@ -132,7 +132,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | measurement1                               |             |        |         |         |
 | measurement2                               |             |        | NT50, NT80, NT90        |         |
 | result_calculation_method                  |             |        |         |         |
-| tool                                       | softwave used |        |         |         |
+| tool                                       | software used |        |         |         |
 | cutoff titer                               |             |        |         |         |
 | treatment of negative values               |             |        |         |         |
 | treatment of values above highest dilution |             |        |         |         |
