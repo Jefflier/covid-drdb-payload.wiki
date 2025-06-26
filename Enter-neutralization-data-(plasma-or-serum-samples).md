@@ -147,7 +147,7 @@ Please read [Enter neutralization data (metadata tables)](/hivdb/covid-drdb-payl
 
 ### Neutralization potency tables
 
-**⚠️Note**  Please note that if there is potency(GMT), then you do not need to enter rx_fold and ref_isolate_pairs table!!!
+**⚠️Note**  Please note that if there is potency(GMT), then you do not need to enter rx_fold table!!!
 #### [`rx_potency`](/hivdb/covid-drdb-payload/tree/master/tables/rx_potency)
 
 | Column name         | Description                                                                                                                       | Format       | Default | Comment |
