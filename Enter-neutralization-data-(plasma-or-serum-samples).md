@@ -146,7 +146,7 @@ In this section, we describe each table and its columns. The primary key or join
 Please read [Enter neutralization data (metadata tables)](/hivdb/covid-drdb-payload/wiki/Enter-neutralization-data-(metadata-tables))
 
 ### Neutralization potency tables
-
+Please note that if there is potency(GMT), then you do not need to enter rx_fold and ref_isolate_pairs table!!!
 #### [`rx_potency`](/hivdb/covid-drdb-payload/tree/master/tables/rx_potency)
 
 | Column name         | Description                                                                                                                       | Format       | Default | Comment |
