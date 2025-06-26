@@ -40,12 +40,12 @@ Information of isolates/variants and mutations usually appear in the 'Methods' s
 
 | Column name  | Description                                 | Format | Default | Comment                                                            |
 |--------------|---------------------------------------------|--------|---------|--------------------------------------------------------------------|
-| **iso_name** |Isolate name|        |         |                                                                    |
-| var_name     |                                             |        | `NULL`  | Please see `variants` table.                                     |
-| site_directed|Site-directed mutagenesis indicator|        |         | `TRUE` for virus with single mutation created in lab, else `FALSE` |
+| **iso_name** |Isolate name|        |         |e. g. XBB Spike, S:136Y|
+| var_name     |                                             |        | `NULL`  | Please see `variants` table.   e. g. Delta, Omicron/BA.5                                |
+| site_directed|Site-directed mutagenesis indicator|        |         | `TRUE` for virus with single mutation created in lab, else `FALSE`, mostly FALSE|
 | gisaid_id    | GISAID ID **without** the prefix `EPI_ISL_` |        | `NULL`  |e. g. 2158617|
 | genbank_accn | Genbank accession number                    |        | `NULL`  |LC644163|
-| sra_accn     | SRA accession number                        |        | `NULL`  |                                                                    |
+| sra_accn     | SRA accession number                        |        | `NULL`  |MW822592.1|
 | expandable   |                                             |        |         | `TRUE` for most case; `FALSE` for non-SARS-CoV-2 viruses           |
 
 
@@ -54,8 +54,8 @@ Information of isolates/variants and mutations usually appear in the 'Methods' s
 | Column name            | Description                                                                                                       | Format | Default | Comment |
 |------------------------|-------------------------------------------------------------------------------------------------------------------|--------|---------|---------|
 | var_name               | Variant name ([naming rules](/Jefflier/covid-drdb-payload/wiki/Record-Variants,-isolates,-and-mutations#naming-rules)) |        |         |         |
-| as_wildtype            | `TRUE` if this variant should be treated as a wild type; else `FALSE`                                             |        |         |         |
-| consensus_availability |                                                                                                                   |        | `FALSE` |         |
+| as_wildtype            | `TRUE` if this variant should be treated as a wild type; else `FALSE`                                             |        |         |mostly TRUE|
+| consensus_availability |                                                                                                                   |        | `FALSE` |mostly FALSE|
 
 
 
@@ -80,10 +80,10 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 ### Just need to enter the first column, 'vaccine name'.
 | Column name  | Description                                                                                                                                                                                               | Format | Default | Comment |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|---------|---------|
-| **vaccine_name** | Vaccine name                                                                                                                                                                                             |        |         |         |
+| **vaccine_name** | Vaccine name                                                                                                                                                                                             |        |         |e. g. BNT162b2|
 | vaccine_type| one of "mRNA, Viral vector, Protein subunit, Inactivated virus, Mixed, DNA |        |         |         |
-| developer| Company or institution name                                                                                                                                                                                     |        |         |         |
-| developer_country| Country name of Company |        |         |         |
+| developer| Company or institution name                                                                                                                                                                                     |        |         |e. g. Moderna|
+| developer_country| Country name of Company |        |         |e. g. United States|
 | st_shot|           |        |         |         |
 | priority|          |        |         |         |
 
@@ -93,9 +93,9 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 |--------------------------------------------|-------------|--------|---------|---------|
 | ref_name                                   | Ref ID      |        |         |         |
 | assay_name                                 |             |        | live_virus |         |
-| cell line                                  | cell line name            |        |         |         |
-| cell line ref.                             | cell line reference number            |   'NULL'     |         |         |
-| LOD_low                                    | starting dilution            |        |         | do not account for further dilution after adding of virus    |
+| cell line                                  | cell line name            |        |         |e. g. Vero|
+| cell line ref.                             | cell line reference number            |        |'NULL'|e. g. ATCC, CCL-81|
+| LOD_low                                    | starting dilution            |        |   'NULL'     | do not account for further dilution after adding of virus    |
 | LOD_high                                   | highest dilution            |        |         |         |
 | dilution_fold                              |             |        |         |         |
 | dilutions                                  | number of dilutions performed            |        |         |         |
@@ -104,10 +104,10 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | cell_no.                                   | number of cells added per well            |        |         |         |
 | culture_time                               | culture/incubation time after addtion of virus and cells            | hour       |         | just enter number, transfer to hours        |
 | read_out                                   | method of assay result read out            |        | CPE, plaque, or focus        |         |
-| measurement1                               |             |        |         |         |
+| measurement1                               |             |        |         |e. g. 50% neutralization titer, 80% neutralization titer|
 | measurement2                               |             |        | NT50, NT80, NT90        |         |
-| result_calculation_method                  |             |        |         |         |
-| tool                                       | software used |        |         |         |
+| result_calculation_method                  |             |        |         |e. g. Spearman-Karber method|
+| tool                                       | software used |        |         |e. g. R package|
 | cutoff titer                               |             |        |         |         |
 | treatment of negative values               |             |        |         |         |
 | treatment of values above highest dilution |             |        |         |         |
@@ -131,8 +131,8 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | read_out                                   | method of assay result read out            |        | firefly luciferase, GFP    |         |
 | measurement1                               |             |        |         |         |
 | measurement2                               |             |        | NT50, NT80, NT90        |         |
-| result_calculation_method                  |             |        |         |         |
-| tool                                       | software used |        |         |         |
+| result_calculation_method                  |             |        |         |e. g. four-parameter non-linear regression|
+| tool                                       | software used |        |         |e. g. GraphPad Prism |
 | cutoff titer                               |             |        |         |         |
 | treatment of negative values               |             |        |         |         |
 | treatment of values above highest dilution |             |        |         |         |
