@@ -57,8 +57,8 @@ Information of isolates/variants and mutations usually appear in the 'Methods' s
 | Column name            | Description                                                                                                       | Format | Default | Comment |
 |------------------------|-------------------------------------------------------------------------------------------------------------------|--------|---------|---------|
 | var_name               | Variant name ([naming rules](/Jefflier/covid-drdb-payload/wiki/Record-Variants,-isolates,-and-mutations#naming-rules)) |        |         |         |
-| as_wildtype            | `TRUE` if this variant should be treated as a wild type; else `FALSE`                                             |        |         |mostly TRUE|
-| consensus_availability |                                                                                                                   |        | `FALSE` |mostly FALSE|
+| as_wildtype            | `TRUE` if this variant should be treated as a wild type; else `FALSE`                                             |        |         |mostly FALSE|
+| consensus_availability |                                                                                                                   |        | `FALSE` |mostly TRUE|
 
 
 
