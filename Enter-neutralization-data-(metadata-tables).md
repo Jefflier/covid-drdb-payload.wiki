@@ -43,10 +43,12 @@ Information of isolates/variants and mutations usually appear in the 'Methods' s
 |--------------|---------------------------------------------|--------|---------|--------------------------------------------------------------------|
 | **iso_name** |Isolate name|        |         |e. g. XBB Spike, S:136Y|
 | var_name *   |                                             |        | `NULL`  | Please see `variants` table.   e. g. Delta, Omicron/BA.5                                |
-| site_directed *|Site-directed mutagenesis indicator|        |         | `TRUE` for virus with single mutation created in lab, else `FALSE`, mostly FALSE|
-| gisaid_id    | GISAID ID **without** the prefix `EPI_ISL_` |        | `NULL`  |e. g. 2158617|
-| genbank_accn | Genbank accession number                    |        | `NULL`  |LC644163|
+| site_directed *| * Site-directed mutagenesis indicator|        |         | `TRUE` for virus with single mutation created in lab, else `FALSE`, mostly FALSE|
+| gisaid_id    | * GISAID ID **without** the prefix `EPI_ISL_` |        | `NULL`  |e. g. 2158617|
+| genbank_accn | Genbank accession number                    |        | `NULL`  | NC_045512.2 |
 | sra_accn     | SRA accession number                        |        | `NULL`  |MW822592.1|
+| other_database  | database other than the above three      |        | `NULL`  |DNA Data Bank of Japan|
+| other_db_accn     | accession number in the other database |        | `NULL`  | LC644163  |
 | expandable   |                                             |        |         | `TRUE` for most case; `FALSE` for non-SARS-CoV-2 viruses           |
 
 
