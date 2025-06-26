@@ -10,9 +10,9 @@
 
 For these tables, you need to enter the data from all papers you received into each one table.
 
-### [`articles`](/hivdb/covid-drdb-payload/blob/master/tables/articles.csv)
+### [`articles`](/Jefflier/covid-drdb-payload/blob/master/tables/articles.csv)
 
-About create a new RefID, please read [here](/hivdb/covid-drdb-payload/wiki/Name-a-new-article,-RefID)
+About create a new RefID, please read [here](/Jefflier/covid-drdb-payload/wiki/Name-a-new-article,-RefID)
 
 | Column name  | Description | Format                        | Default | Comment                                       |
 |--------------|-------------|-------------------------------|---------|-----------------------------------------------|
@@ -25,17 +25,17 @@ About create a new RefID, please read [here](/hivdb/covid-drdb-payload/wiki/Name
 | date_updated |             | `YYYY-MM-DD`                  | NULL    |                                               |
 | operator     |             | `Xxx Xxxxxx`                  |        |Spell your name                                 |
 
-### [`isolates`](/hivdb/covid-drdb-payload/blob/master/tables/isolates.csv)
+### [`isolates`](/Jefflier/covid-drdb-payload/blob/master/tables/isolates.csv)
 
-The [`isolates.d`](/hivdb/covid-drdb-payload/tree/master/tables/isolates.d) is for organizing isolates by studies. All files in this folder will be merged in to [`isolates.csv`](/hivdb/covid-drdb-payload/blob/master/tables/isolates.csv) file.
+The [`isolates.d`](/Jefflier/covid-drdb-payload/tree/master/tables/isolates.d) is for organizing isolates by studies. All files in this folder will be merged in to [`isolates.csv`](/Jefflier/covid-drdb-payload/blob/master/tables/isolates.csv) file.
 
-The concept of `isolates` in the database is for recording isolates, variants and mutations. Each neutralization data should link to an **isolate**. Each **isolate name** represents a list of **mutations** and an **isolate** may belongs to a **variant**. Please see [Record Variants, isolates, and mutations](/hivdb/covid-drdb-payload/wiki/Record-Variants,-isolates,-and-mutations) for more details.
+The concept of `isolates` in the database is for recording isolates, variants and mutations. Each neutralization data should link to an **isolate**. Each **isolate name** represents a list of **mutations** and an **isolate** may belongs to a **variant**. Please see [Record Variants, isolates, and mutations](/Jefflier/covid-drdb-payload/wiki/Record-Variants,-isolates,-and-mutations) for more details.
 
 Information of isolates/variants and mutations usually appear in the 'Methods' section of the paper, sometimes in the Appendix.  Please find the `isolate`, 'variants' and `mutations` from the paper in the orders below:
 
 1. **GISAID/GenBank**. If the paper provided the GISAID or GenBank ID for the isolates, just enter it in the table. 
 
-2. **Mutation list in paper**. Some papers provide the full list of mutations for the viruses. This is our alternative source of the mutation lists if the GISAID/GenBank accessions are not available from the paper. [You need to convert the genes and positions to the database format](/hivdb/covid-drdb-payload/wiki/Record-Variants,-isolates,-and-mutations).
+2. **Mutation list in paper**. Some papers provide the full list of mutations for the viruses. This is our alternative source of the mutation lists if the GISAID/GenBank accessions are not available from the paper. [You need to convert the genes and positions to the database format](/Jefflier/covid-drdb-payload/wiki/Record-Variants,-isolates,-and-mutations).
 3. **Consensus**. If the paper only reports the name of the variants or PANGOLIN names. Please find the corresponding isolate in `isolates` table and use "[PANGOLIN NAME] full genome" for authentic virus assay or "[PANGOLIN NAME] Spike" for pseudovirus assay.
 
 | Column name  | Description                                 | Format | Default | Comment                                                            |
@@ -49,7 +49,7 @@ Information of isolates/variants and mutations usually appear in the 'Methods' s
 | expandable   |                                             |        |         | `TRUE` for most case; `FALSE` for non-SARS-CoV-2 viruses           |
 
 
-### [`variants`](/hivdb/covid-drdb-payload/blob/master/tables/variants.csv)
+### [`variants`](/Jefflier/covid-drdb-payload/blob/master/tables/variants.csv)
 
 | Column name            | Description                                                                                                       | Format | Default | Comment |
 |------------------------|-------------------------------------------------------------------------------------------------------------------|--------|---------|---------|
@@ -60,10 +60,10 @@ Information of isolates/variants and mutations usually appear in the 'Methods' s
 
 
 
-### [`isolate_mutations`](/hivdb/covid-drdb-payload/blob/master/tables/isolate_mutations.csv)
+### [`isolate_mutations`](/Jefflier/covid-drdb-payload/blob/master/tables/isolate_mutations.csv)
 
 ### You do not need to enter this table.
-The [`isolate_mutations.d`](/hivdb/covid-drdb-payload/tree/master/tables/isolate_mutations.d) is for organizing isolate mutations by studies. All files in this folder will be merged in to [`isolate_mutations.csv`](/hivdb/covid-drdb-payload/blob/master/tables/isolate_mutations.csv) file.
+The [`isolate_mutations.d`](/Jefflier/covid-drdb-payload/tree/master/tables/isolate_mutations.d) is for organizing isolate mutations by studies. All files in this folder will be merged in to [`isolate_mutations.csv`](/Jefflier/covid-drdb-payload/blob/master/tables/isolate_mutations.csv) file.
 
 The `isolate_mutations` table stores a list of mutations for each `isolate` in the `isolates` table. If you are adding a new isolate to the `isolates.csv` table, then you should add the mutation list to the `isolate_mutations` table.
 
@@ -76,7 +76,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | count        |                                                                                                                                                                                                           | `NULL` |         |         |
 | total        |                                                                                                                                                                                                           | `NULL` |         |         |
 
-### [`vaccines`](/hivdb/covid-drdb-payload/blob/master/tables/vaccines.csv)
+### [`vaccines`](/Jefflier/covid-drdb-payload/blob/master/tables/vaccines.csv)
 ### Just need to enter the first column, 'vaccine name'.
 | Column name  | Description                                                                                                                                                                                               | Format | Default | Comment |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|---------|---------|
