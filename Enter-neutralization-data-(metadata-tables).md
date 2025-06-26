@@ -5,6 +5,7 @@
 - [`variants`](#variants)
 - [`isolate_mutations`](#isolate_mutations)
 - [`vaccines`](#vaccines)
+- [`subjects`](#subjects)
 - [`assay_live_virus`](#assay_live_virus)
 - [`assay_pseudovirus`](#assay_pseudovirus)
 
@@ -86,6 +87,20 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | developer_country| Country name of Company |        |         |e. g. United States|
 | st_shot|           |        |         |         |
 | priority|          |        |         |         |
+
+#### [`subjects`](/hivdb/covid-drdb-payload/blob/master/tables/subjects)
+
+| Column name     | Description                                 | Format | Default | Comment |
+|-----------------|---------------------------------------------|--------|---------|---------|
+| ref_name        | RefID                                       |        |         |         |
+| subject_name    | `subject_name` from `subject_plasma` table  |        |         |         |
+| subject_species |                                             |        | Human   |         |
+| birth_year      | Calculate by `year of plasma isolate - age` |        | `NULL`  |         |
+| age|                                             |        | `NULL`  |         |
+| gender          |                                             |        | `NULL`  |         |
+| underlying disease|                                           |        | `NULL`  |         |
+| BMI             |                                             |        | `NULL`  |         |
+| num_subjects    | number of subjects                          |        | 1       |         |
 
 ### [`assay_live_virus`](/Jefflier/covid-drdb-payload/blob/master/tables/vaccines.csv)
 #### information can be found in 'Methods' or supplementary
@@ -233,6 +248,20 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | priority         | 优先级信息              |      |        |      |
 
 ---
+
+## [`subjects`](/Jefflier/covid-drdb-payload/blob/master/tables/subjects)
+
+| 列名              | 描述                                      | 格式     | 默认值  | 备注                              |
+|-------------------|-------------------------------------------|----------|---------|-----------------------------------|
+| ref_name          | 引用编号（RefID）                         |          |         |                                   |
+| subject_name      | 来自 `subject_plasma` 表中的受试者名称   |          |         |                                   |
+| subject_species   | 受试者物种                                |          | Human   |                                   |
+| birth_year        | 出生年份（计算方式：血浆采集年份 - 年龄） |          | `NULL`  | 可根据年龄和采样年份反推         |
+| age               | 年龄                                      |          | `NULL`  | 单位为岁（years）                 |
+| gender            | 性别                                      |          | `NULL`  | 如 Male, Female                   |
+| underlying disease| 基础疾病                                  |          | `NULL`  | 如有高血压、糖尿病可填写         |
+| BMI               | 身体质量指数                              |          | `NULL`  | 体重(kg)/身高²(m²)                |
+| num_subjects      | 受试者人数                                |          | 1       | 单个记录对应多少人（通常为 1）   |
 
 ## assay_live_virus 表（真实病毒中和实验）
 
