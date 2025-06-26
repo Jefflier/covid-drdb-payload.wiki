@@ -12,9 +12,9 @@ Because of the heterogeneity of data, we provide different documents to explain 
 
 - [Enter neutralization data (metadata tables)](/Jefflier/covid-drdb-payload/wiki/Enter-neutralization-data-(metadata-tables))
 - [Enter neutralization data (plasma)](/Jefflier/covid-drdb-payload/wiki/Enter-neutralization-data-(plasma))
-  - [template file](/Jefflier/covid-drdb-payload/files/8932789/plasma_template.xlsx)
+  - [template file](/Jefflier/covid-drdb-payload/plasma_template.xlsx)
 - [Enter-neutralization-data-(mAb).md](/Jefflier/covid-drdb-payload/wiki/Enter-neutralization-data-.mAb.md)
-  - [template file](/Jefflier/covid-drdb-payload/files/8931853/mAb_template.xlsx)
+  - [template file](/Jefflier/covid-drdb-payload/mAb_template.xlsx)
 
 Comment: if you find the `iso_name` already exists in the database, you can skip the `isolates` and `isolate_mutations` tables. This also applies to other tables like `antibodies`, `vaccines`, etc. The goal of the template is to standardize the process, you don't need to fill in duplicated information that already exists in the database.
 
