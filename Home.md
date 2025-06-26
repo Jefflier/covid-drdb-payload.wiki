@@ -11,7 +11,7 @@ This document is about how to contribute to the database, how to enter data, and
 Because of the heterogeneity of data, we provide different documents to explain them separately.
 
 - [Enter neutralization data (metadata tables)](/Jefflier/covid-drdb-payload/wiki/Enter-neutralization-data-(metadata-tables))
-- [Enter neutralization data ((plasma-or-serum-samples))](/Jefflier/covid-drdb-payload/wiki/Enter-neutralization-data-((plasma-or-serum-samples)))
+- [Enter neutralization data (plasma-or-serum-samples)](/Jefflier/covid-drdb-payload/wiki/Enter-neutralization-data-(plasma-or-serum-samples))
   - [template file](/Jefflier/covid-drdb-payload/plasma_template.xlsx)
 - [Enter-neutralization-data-(mAb).md](/Jefflier/covid-drdb-payload/wiki/Enter-neutralization-data-.mAb.md)
   - [template file](/Jefflier/covid-drdb-payload/mAb_template.xlsx)
