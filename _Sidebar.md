@@ -1,7 +1,6 @@
 ## Enter neutralization data
 
 - [Enter neutralization data (metadata tables)](/Jefflier/covid-drdb-payload/wiki/Enter-neutralization-data-(metadata-tables))
-- [Enter neutralization data (assay)](/Jefflier/covid-drdb-payload/wiki/Enter-neutralization-data-(assay))
 - [Enter neutralization data (plasma-or-serum-samples)](/Jefflier/covid-drdb-payload/wiki/Enter-neutralization-data-(plasma-or-serum-samples))
 - [Enter neutralization data (mAb)](/Jefflier/covid-drdb-payload/wiki/Enter-neutralization-data-(mAb))
 - [Enter neutralization data (submit data)](/Jefflier/covid-drdb-payload/wiki/Enter-neutralization-data-(submit-data))
