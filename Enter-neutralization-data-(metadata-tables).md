@@ -162,6 +162,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 - [`variants`](#variants)
 - [`isolate_mutations`](#isolate_mutations)
 - [`vaccines`](#vaccines)
+- [`subjects`](#subjects)
 - [`assay_live_virus`](#assay_live_virus)
 - [`assay_pseudovirus`](#assay_pseudovirus)
 
