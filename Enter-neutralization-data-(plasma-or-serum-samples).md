@@ -236,7 +236,7 @@ The concept of `subject_name` represents an individual or a group of people shar
 | location             | Country name                                                                               |              |         |         |
 | section              | Figure, table, supplementary content or paragraph number from where the data are extracted |              |         |         |
 
-#### [`subjects`](/hivdb/covid-drdb-payload/blob/master/tables/subjects)
+#### [`subjects`](/Jefflier/covid-drdb-payload/blob/master/tables/subjects)
 
 | Column name     | Description                                 | Format | Default | Comment |
 |-----------------|---------------------------------------------|--------|---------|---------|
