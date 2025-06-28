@@ -88,7 +88,6 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | vaccine_component|The antigen which induces the immune response |        |         |         |
 | developer| Company or institution name                                                                                                                                                                                     |        |         |e. g. Moderna|
 | developer_country| Country name of Company |        |         |e. g. United States|
-| st_shot|           |        |         |         |
 | priority|          |        |         |         |
 
 #### [`subjects`](/hivdb/covid-drdb-payload/blob/master/tables/subjects)
@@ -248,8 +247,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | vaccine_type     | 疫苗类型                | mRNA, 病毒载体, 蛋白亚单位, 灭活病毒, 混合, DNA |        |      |
 | developer        | 开发机构                |      |        | 如 Moderna |
 | developer_country| 所在国家                |      |        | 如 美国 |
-| st_shot          | 初始接种信息            |      |        |      |
-| priority         | 优先级信息              |      |        |      |
+| priority         | 疫苗上市时间先后             |      |        |      |
 
 ---
 
