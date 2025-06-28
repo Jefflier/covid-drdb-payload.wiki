@@ -85,6 +85,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 |--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|---------|---------|
 | **vaccine_name** | Vaccine name                                                                                                                                                                                             |        |         |e. g. BNT162b2|
 | vaccine_type| one of "mRNA, Viral vector, Protein subunit, Inactivated virus, Mixed, DNA |        |         |         |
+| vaccine_component|The antigen which induces the immune response |        |         |         |
 | developer| Company or institution name                                                                                                                                                                                     |        |         |e. g. Moderna|
 | developer_country| Country name of Company |        |         |e. g. United States|
 | st_shot|           |        |         |         |
