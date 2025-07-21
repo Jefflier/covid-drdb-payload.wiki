@@ -50,6 +50,7 @@ Information of isolates/variants and mutations usually appear in the 'Methods' s
 | other_database  | database other than the above three      |        | `NULL`  |DNA Data Bank of Japan|
 | other_db_accn     | accession number in the other database |        | `NULL`  | LC644163  |
 | expandable   |                                             |        |         | `TRUE` for most case; `FALSE` for non-SARS-CoV-2 viruses           |
+| operator     |             | `Xxx Xxxxxx`                  |        |Spell your name                                 |
 
 
 ### [`variants`](/Jefflier/covid-drdb-payload/blob/master/tables/variants.csv)
@@ -59,6 +60,7 @@ Information of isolates/variants and mutations usually appear in the 'Methods' s
 | var_name               | Variant name ([naming rules](/Jefflier/covid-drdb-payload/wiki/Record-Variants,-isolates,-and-mutations#naming-rules)) |        |         |         |
 | as_wildtype            | `TRUE` if this variant should be treated as a wild type; else `FALSE`                                             |        |         |mostly FALSE|
 | consensus_availability |                                                                                                                   |        | `TRUE` |mostly TRUE|
+| operator     |             | `Xxx Xxxxxx`                  |        |Spell your name                                 |
 
 
 
