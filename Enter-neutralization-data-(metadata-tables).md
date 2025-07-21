@@ -90,7 +90,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | vaccine_component|The antigen which induces the immune response |        |         |         |
 | developer| Company or institution name                                                                                                                                                                                     |        |         |e. g. Moderna|
 | developer_country| Country name of Company |        |         |e. g. United States|
-| priority|          |        |         |         |
+| operator     |             | `Xxx Xxxxxx`                  |        |Spell your name                                 |
 
 #### [`subjects`](/hivdb/covid-drdb-payload/blob/master/tables/subjects)
 
