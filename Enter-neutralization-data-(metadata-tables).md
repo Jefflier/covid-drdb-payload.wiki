@@ -105,6 +105,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | underlying disease|                                           |        | `NULL`  |         |
 | BMI             |                                             |        | `NULL`  |         |
 | num_subjects    | number of subjects                          |        | 1       |         |
+| operator     |             | `Xxx Xxxxxx`                  |        |Spell your name                                 |
 
 ### [`assay_live_virus`](/Jefflier/covid-drdb-payload/blob/master/tables/vaccines.csv)
 #### information can be found in 'Methods' or supplementary
@@ -130,6 +131,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | cutoff titer                               |             |        |         |         |
 | treatment of negative values               |             |        |         |         |
 | treatment of values above highest dilution |             |        |         |         |
+| operator     |             | `Xxx Xxxxxx`                  |        |Spell your name                                 |
 
 ### [`assay_pseudovirus`](/Jefflier/covid-drdb-payload/blob/master/tables/vaccines.csv)
 | Column name                                | Description | Format | Default | Comment |
@@ -155,6 +157,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | cutoff titer                               |             |        |         |         |
 | treatment of negative values               |             |        |         |         |
 | treatment of values above highest dilution |             |        |         |         |
+| operator     |             | `Xxx Xxxxxx`                  |        |Spell your name                                 |
 
 ### [`中文`]
 # 元数据表清单
@@ -211,6 +214,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | genbank_accn   | GenBank 编号             |       | NULL   | 如 LC644163 |
 | sra_accn       | SRA 数据库编号           |       | NULL   | 如 MW822592.1 |
 | expandable     | 是否可扩展               |       | TRUE   | 非SARS-CoV-2可设为 FALSE |
+| operator       | 操作者姓名       | `Xxx Xxxxxx`                 |          | 请拼写出你的全名 |
 
 ---
 
@@ -221,6 +225,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | var_name               | 变异株名称（[命名规则](https://github.com/Jefflier/covid-drdb-payload/wiki/Record-Variants,-isolates,-and-mutations#naming-rules)） |      |        |      |
 | as_wildtype            | 是否作为野生型（对照）                     |      | TRUE   | 多数为 TRUE |
 | consensus_availability | 是否有共识序列                             |      | FALSE  | 多数为 FALSE |
+| operator       | 操作者姓名       | `Xxx Xxxxxx`                 |          | 请拼写出你的全名 |
 
 ---
 
@@ -249,7 +254,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | vaccine_type     | 疫苗类型                | mRNA, 病毒载体, 蛋白亚单位, 灭活病毒, 混合, DNA |        |      |
 | developer        | 开发机构                |      |        | 如 Moderna |
 | developer_country| 所在国家                |      |        | 如 美国 |
-| priority         | 疫苗上市时间先后             |      |        |      |
+| operator       | 操作者姓名       | `Xxx Xxxxxx`                 |          | 请拼写出你的全名 |
 
 ---
 
@@ -266,6 +271,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | underlying disease| 基础疾病                                  |          | `NULL`  | 如有高血压、糖尿病可填写         |
 | BMI               | 身体质量指数                              |          | `NULL`  | 体重(kg)/身高²(m²)                |
 | num_subjects      | 受试者人数                                |          | 1       | 单个记录对应多少人（通常为 1）   |
+| operator       | 操作者姓名       | `Xxx Xxxxxx`                 |          | 请拼写出你的全名 |
 
 ## assay_live_virus 表（真实病毒中和实验）
 
@@ -293,6 +299,7 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | cutoff titer                         | 阈值                                   |      |        |      |
 | treatment of negative values         | 阴性处理方式                           |      |        |      |
 | treatment of values above highest dilution | 超值处理方式                      |      |        |      |
+| operator       | 操作者姓名       | `Xxx Xxxxxx`                 |          | 请拼写出你的全名 |
 
 ---
 
@@ -321,4 +328,5 @@ The `isolate_mutations` table stores a list of mutations for each `isolate` in t
 | cutoff titer                         | 判定阈值                               |      |        |      |
 | treatment of negative values         | 阴性值处理                             |      |        |      |
 | treatment of values above highest dilution | 超值处理方式                      |      |        |      |
+| operator       | 操作者姓名       | `Xxx Xxxxxx`                 |          | 请拼写出你的全名 |
 
